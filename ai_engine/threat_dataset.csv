@@ -1,0 +1,25 @@
+﻿text,label
+"Your account has been suspended. Verify your password immediately.",Phishing
+"Click this link to claim your free reward.",Phishing
+"Urgent: Your bank account requires verification.",Phishing
+"Your package delivery failed. Update your details.",Phishing
+"Confirm your login credentials to avoid account closure.",Phishing
+"Unusual sign in detected. Verify your identity.",Phishing
+"Congratulations! You have won a prize. Claim now.",Phishing
+"Your payment failed. Update your card information.",Phishing
+"Unknown executable detected on the computer.",Malware
+"Suspicious program attempting unauthorized access.",Malware
+"An application is modifying system files unexpectedly.",Malware
+"Untrusted software detected by endpoint monitoring.",Malware
+"Suspicious script execution detected.",Malware
+"Unknown process attempting to access sensitive data.",Malware
+"Unauthorized software installation detected.",Malware
+"Files have been encrypted and payment is demanded.",Ransomware
+"Your documents are inaccessible due to encryption.",Ransomware
+"Data encrypted. Payment required for recovery.",Ransomware
+"Suspicious mass file encryption activity detected.",Ransomware
+"Critical files renamed with an unknown extension.",Ransomware
+"Ransom note detected in the documents folder.",Ransomware
+"Multiple files encrypted by an unknown process.",Ransomware
+"System files encrypted and recovery payment requested.",Ransomware
+"Potentially harmful attachment detected.",Malware
